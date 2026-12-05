@@ -1,0 +1,1 @@
+{"name": "MY MONEY", "short_name": "MY MONEY", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#F8F5EE", "theme_color": "#203F35", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
